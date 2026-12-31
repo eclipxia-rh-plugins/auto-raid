@@ -29,6 +29,7 @@ When a raid is won, the `AutoRaid` module (category: Player):
 | 1.21.4    | `1.21.4/` | Mojmap + Parchment    |
 | 1.21.11   | `1.21.11/`| Mojmap + Parchment    |
 | 26.2      | `26.2/`   | none (unobfuscated)   |
+| 26.4.1    | `26.4.1/` | none (unobfuscated)   |
 
 Each version is built as its own jar: `auto-raid-<minecraft version>-<plugin version>.jar`.
 
@@ -88,7 +89,7 @@ python3 tools/make_void_world.py <farm.litematic> <version>/run/saves <version>
 # e.g. python3 tools/make_void_world.py farm.litematic 26.2/run/saves 26.2
 ```
 
-Supported versions are `1.21.4`, `1.21.11` and `26.2`. The world is named `Void Raid`. Block entities (chests, hoppers, signs) are kept; entities are dropped. A schematic is not included in this repository.
+The script supports `1.21.4`, `1.21.11` and `26.2`. The world is named `Void Raid`. Block entities (chests, hoppers, signs) are kept; entities are dropped. A schematic is not included in this repository.
 
 ## License
 
